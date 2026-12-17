@@ -19,10 +19,8 @@ def dfs_iterative(graph, start):
         node = stack.pop()
         if visited[node]:
             continue
-
         visited[node] = True
         order.append(node)
-
         for neighbor, _ in graph[node]:
             if not visited[neighbor]:
                 stack.append(neighbor)
